@@ -16,6 +16,10 @@ def adios():
 def chamoy():
     return 'Chamoy'
 
+@app.route('/ricardo')
+def ricardo():
+    return 'Hola soy ricardo'
+
 # Verifica si este archivo es el programa principal que se está ejecutando
 if __name__ == '__main__':
 # Inicia el servidor web
