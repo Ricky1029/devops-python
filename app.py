@@ -11,6 +11,11 @@ def hola_mundo():
 @app.route('/adios')
 def adios():
     return 'Adios papus'
+
+@app.route('/chamoy')
+def chamoy():
+    return 'Chamoy'
+
 # Verifica si este archivo es el programa principal que se está ejecutando
 if __name__ == '__main__':
 # Inicia el servidor web
